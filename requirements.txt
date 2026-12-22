@@ -1,0 +1,11 @@
+PySide6
+openpyxl
+pandas
+xlrd
+xlwt
+reportlab
+pdfplumber
+rapidocr_onnxruntime
+portalocker
+pywin32
+nuitka
